@@ -1,0 +1,124 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif;
+}
+
+body {
+    background-color: #feffff;
+    color: #333;
+    padding-bottom: 50px;
+}
+
+header {
+    background-color: white;
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    height: 30px;
+    margin-right: 10px;
+}
+
+.logo span {
+    font-weight: bold;
+    font-size: 20px;
+    color: 0A6AC4;
+}
+
+.logo h {
+    font-weight: bold;
+    font-size: 20px;
+    color: rgb(0, 0, 0);
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+}
+
+nav a.active {
+    color: #1e40af;
+    font-weight: bold;
+    border-bottom: 2px solid #1e40af;
+}
+
+.profile-pic img {
+    height: 35px;
+    width: 35px;
+    border-radius: 50%;
+}
+
+
+.profile-container {
+    max-width: 500px;
+    margin: 40px auto;
+    text-align: center;
+}
+
+.profile-pict {
+    width: 300px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.profile-form {
+    display: flex;
+    flex-direction: column;
+    text-align: left;
+    margin-top: 20px;
+}
+
+.profile-form label {
+    margin: 12px 0 4px;
+    font-weight: 500;
+}
+
+.profile-form input,
+.profile-form textarea {
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    resize: none;
+}
+
+.profile-form input:focus,
+.profile-form textarea:focus {
+    border-color: #005BBF;
+    outline: none;
+}
+
+.profile-form button {
+    margin-top: 24px;
+    padding: 10px;
+    font-size: 16px;
+    border: 2px solid #005BBF;
+    background-color: #fff;
+    color: #297be6;
+    cursor: pointer;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.profile-form button:hover {
+    background-color: #297be6;
+    color: #fff;
+}

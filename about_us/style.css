@@ -1,0 +1,135 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', 'Segoe UI', 'Roboto', 'Helvetica Neue', Arial, sans-serif;
+}
+
+body {
+    background-color: #feffff;
+    color: #333;
+    padding-bottom: 50px;
+}
+
+header {
+    background-color: white;
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    height: 30px;
+    margin-right: 10px;
+}
+
+.logo span {
+    font-weight: bold;
+    font-size: 20px;
+    color: 0A6AC4;
+}
+
+.logo h {
+    font-weight: bold;
+    font-size: 20px;
+    color: rgb(0, 0, 0);
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+}
+
+nav a.active {
+    color: #1e40af;
+    font-weight: bold;
+    border-bottom: 2px solid #1e40af;
+}
+
+.profile-pic img {
+    height: 35px;
+    width: 35px;
+    border-radius: 50%;
+}
+
+.image-container {
+    position: relative;
+    width: 80%;
+    margin: 20px auto;
+}
+
+.image-container img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.text-overlay {
+    position: absolute;
+    bottom: 10%;
+    width: 100%;
+    color: white;
+    text-align: center;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+.text-overlay h1 {
+    font-size: 30px;
+    margin-bottom: 50px;
+    font-weight: 600;
+}
+
+.text-overlay p {
+    font-size: 18px;
+    font-weight: 200;
+}
+
+.content {
+    position: absolute;
+    width: 100%;
+    text-align: center;
+    align-items: center;
+    box-sizing: border-box;
+}
+
+.content h1 {
+    font-size: 22px;
+    font-weight: 600;
+    color: black;
+}
+
+.content p {
+    font-size: 18px;
+    font-weight: 300;
+    color: black;
+}
+
+.content ul {
+    font-size: 18px;
+    font-weight: 300;
+    list-style-position: inside;
+    text-align: left;
+    margin: 0 auto;
+    width: fit-content;
+    color: black;
+}
+
+.content ul li {
+    margin-bottom: 10px;
+    line-height: 1.5;
+}
